@@ -63,6 +63,7 @@ After downloading, place or link the files using a structure similar to the layo
 
 - [Sensor Modality Comparison Demo](https://www.youtube.com/watch?v=COE3oOtfBzM): RGB, grayscale, and panoramic LiDAR signal-image comparison for human detection.
 - [Gated SAHI Detection Demo](https://www.youtube.com/watch?v=3HpCohtvtbI): Gated SAHI-based human detection on panoramic LiDAR signal images for multi-person localization.
+- [2D-to-3D Projection Demo](https://www.youtube.com/watch?v=Hgco81YtqPw): Panoramic LiDAR signal-image detections projected into 3D point-cloud space for human localization.
 
 ---
 
@@ -168,6 +169,8 @@ export MESA_GLSL_VERSION_OVERRIDE=330
 ## 3D Data Visualization
 
 Visualize KITTI-style LiDAR point clouds with 3D human bounding-box labels.
+
+Demo video: [2D-to-3D Projection](https://www.youtube.com/watch?v=Hgco81YtqPw)
 
 ```bash
 python3 viz_kitti_3d_labels.py \
