@@ -80,4 +80,15 @@ python3 train_new_aabox.py \
   --out-ckpt /checkpoints/aabox_residual.pt \
   --epochs 60 \
   --batch 16 \
-  --lr 2e-4  
+  --lr 2e-4
+```
+
+## Rub with Ros-2 
+```bash
+cd 3D_detector
+colcon build
+source install/setup.bash
+ros2 run lidar_processing_pkg lidar_processing_node
+
+```
+
