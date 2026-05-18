@@ -13,14 +13,14 @@ HIMAR is a novel framework designed to enhance robotic search and rescue (SAR) o
 
 ## 3D Data visualization
 ```bash
-python3 viz_kitti_3d_labels.py   --velodyne-dir /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/dataset/training/velodyne   --label-dir /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/dataset/training/label_2   --range-m 50   --per-box-color   --bg 1 1 1
+python3 viz_kitti_3d_labels.py   --velodyne-dir /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/dataset/training/velodyne   --label-dir /dataset/training/label_2   --range-m 50   --per-box-color   --bg 1 1 1
 ```
 ## Sensor Modality Comparsion
 ```bash
 
 python3 sensor_modality_comparison.py \
-  --videos-dir /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/dataset/final_2D/rosbag2video/videos  \
-  --weights-dir /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/dataset/final_2D/rosbag2video/weights \
+  --videos-dir videos  \
+  --weights-dir weights \
   --device cuda:0 \
   --imgsz 1024 \
   --conf 0.20 \
@@ -28,3 +28,9 @@ python3 sensor_modality_comparison.py \
   --panel-h 300 \
   --save-video \
   --output sensor_modality_comparison.mp4
+
+## Sensor Modality Comparsion
+```bash
+python3 dataset_statistics.py   --root /dataset  --outdir dataset_statistics \
+  --split training \
+  --subset-mode full
