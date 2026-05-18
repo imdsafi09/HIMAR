@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>lidar_processing_pkg</name>
+  <version>0.0.0</version>
+  <description>LiDAR processing with YOLOv5 in ROS 2</description>
+  <maintainer email="your_email@example.com">your_name</maintainer>
+  <license>Apache License 2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>cv_bridge</depend>  <!-- Added cv_bridge -->
+  <depend>torch</depend>
+  <depend>opencv-python-headless</depend>
+  <depend>numpy</depend>
+  <depend>pillow</depend> <!-- Pillow, the Python Imaging Library -->
+  <depend>ouster-sdk</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
+
+
