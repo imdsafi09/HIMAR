@@ -36,6 +36,16 @@ python3 dataset_statistics.py   --root /dataset  --outdir dataset_statistics \
   --subset-mode full
 ```
 
+## 2D real-time-inference performance with SAHI on/off
+```bash
+python3 inference_vid.py \
+  --video  video.mp4\
+  --weights /weights/best.pt \
+  --device cuda:0 \
+  --sahi off \
+  --force-grayscale
+```
+
 ## RoI generations for model training
 ```bash
 python3 build_RoI_2d3d.py \
