@@ -40,8 +40,8 @@ python3 dataset_statistics.py   --root /dataset  --outdir dataset_statistics \
 ```bash
 python3 build_RoI_2d3d.py \
   --root ouster_dataset_pairs \
-  --out /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/ROI_pairs \
-  --weights /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/runs/detect/train3/weights/best.pt \
+  --out /ROI_pairs \
+  --weights /weights/best.pt \
     --class-id 0 \
   --conf 0.25 \
   --imgsz-h 128 \
@@ -57,9 +57,9 @@ python3 build_RoI_2d3d.py \
 
 
 python3 train_new_aabox.py \
-  --data-root /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/ROI_pairs \
-  --manifest /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/ROI_pairs/manifest.jsonl \
-  --out-ckpt /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/checkpoints/aabox_residual.pt \
+  --data-root /ROI_pairs \
+  --manifest /ROI_pairs/manifest.jsonl \
+  --out-ckpt /checkpoints/aabox_residual.pt \
   --epochs 60 \
   --batch 16 \
   --lr 2e-4  
