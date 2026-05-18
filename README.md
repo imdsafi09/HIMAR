@@ -62,6 +62,7 @@ After downloading, place or link the files using a structure similar to the layo
 ## Media and Demonstrations
 
 - [Sensor Modality Comparison Demo](https://www.youtube.com/watch?v=COE3oOtfBzM): RGB, grayscale, and panoramic LiDAR signal-image comparison for human detection.
+- [Gated SAHI Detection Demo](https://www.youtube.com/watch?v=3HpCohtvtbI): Gated SAHI-based human detection on panoramic LiDAR signal images for multi-person localization.
 
 ---
 
@@ -233,6 +234,8 @@ python3 dataset_statistics.py \
 ## 2D Real-Time Inference with SAHI On/Off
 
 Run real-time or video-based 2D inference. SAHI can be enabled or disabled depending on the desired small-object detection behavior.
+
+Demo video: [Gated SAHI Detection](https://www.youtube.com/watch?v=3HpCohtvtbI)
 
 ```bash
 python3 inference_vid.py \
