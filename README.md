@@ -51,6 +51,14 @@ python3 build_RoI_2d3d.py \
   --z-max 2.5 \
   --save-vis
 ```
+## Dataset Statistics
+```bash
+python3 visualize_roi_pairs.py --root /ROI_pairs \
+  --q-low 3 --q-high 97 \
+  --z-filter-percentile 8
+```
+
+  
 
 ## 3D Measurement and Absolute Human Bounding-Box estimation
 ```bash
