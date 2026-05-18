@@ -35,6 +35,23 @@ python3 dataset_statistics.py   --root /dataset  --outdir dataset_statistics \
   --split training \
   --subset-mode full
 ```
+
+## RoI generations for model training
+```bash
+python3 build_RoI_2d3d.py \
+  --root ouster_dataset_pairs \
+  --out /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/ROI_pairs \
+  --weights /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/runs/detect/train3/weights/best.pt \
+    --class-id 0 \
+  --conf 0.25 \
+  --imgsz-h 128 \
+  --imgsz-w 1024 \
+  --use-z-gate \
+  --z-min -1.2 \
+  --z-max 2.5 \
+  --save-vis
+```
+
 ## 3D Measurement and Absolute Human Bounding-Box estimation
 ```bash
 
