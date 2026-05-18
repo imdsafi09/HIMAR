@@ -34,3 +34,15 @@ python3 sensor_modality_comparison.py \
 python3 dataset_statistics.py   --root /dataset  --outdir dataset_statistics \
   --split training \
   --subset-mode full
+```
+## 3D Measurement and Absolute Human Bounding-Box estimation
+```bash
+
+
+python3 train_new_aabox.py \
+  --data-root /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/ROI_pairs \
+  --manifest /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/ROI_pairs/manifest.jsonl \
+  --out-ckpt /media/imad/908a11c3-5e3f-47d4-9d8e-cfafbebcfe31/home/imad/Response_to_reviewe_HIMAR/3D_preparation/ouster_dataset_pairs/checkpoints/aabox_residual.pt \
+  --epochs 60 \
+  --batch 16 \
+  --lr 2e-4  
