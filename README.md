@@ -59,6 +59,12 @@ After downloading, place or link the files using a structure similar to the layo
 
 ---
 
+## Media and Demonstrations
+
+- [Sensor Modality Comparison Demo](https://www.youtube.com/watch?v=COE3oOtfBzM): RGB, grayscale, and panoramic LiDAR signal-image comparison for human detection.
+
+---
+
 ## Recommended Repository Layout
 
 ```text
@@ -191,7 +197,9 @@ python3 viz_kitti_3d_labels_with_2d.py \
 
 ## Sensor Modality Comparison
 
-Compare detection behavior across sensor modalities or video streams.
+Compare detection behavior across RGB, grayscale, and panoramic LiDAR signal-image modalities.
+
+Demo video: [Sensor Modality Comparison](https://www.youtube.com/watch?v=COE3oOtfBzM)
 
 ```bash
 python3 sensor_modality_comparison.py \
