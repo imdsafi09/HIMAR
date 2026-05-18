@@ -170,7 +170,6 @@ export MESA_GLSL_VERSION_OVERRIDE=330
 
 Visualize KITTI-style LiDAR point clouds with 3D human bounding-box labels.
 
-Demo video: [2D-to-3D Projection](https://www.youtube.com/watch?v=Hgco81YtqPw)
 
 ```bash
 python3 viz_kitti_3d_labels.py \
@@ -203,7 +202,7 @@ python3 viz_kitti_3d_labels_with_2d.py \
 
 Compare detection behavior across RGB, grayscale, and panoramic LiDAR signal-image modalities.
 
-Demo video: [Sensor Modality Comparison](https://www.youtube.com/watch?v=COE3oOtfBzM)
+
 
 ```bash
 python3 sensor_modality_comparison.py \
@@ -238,7 +237,7 @@ python3 dataset_statistics.py \
 
 Run real-time or video-based 2D inference. SAHI can be enabled or disabled depending on the desired small-object detection behavior.
 
-Demo video: [Gated SAHI Detection](https://www.youtube.com/watch?v=3HpCohtvtbI)
+
 
 ```bash
 python3 inference_vid.py \
