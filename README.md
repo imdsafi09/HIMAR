@@ -28,8 +28,8 @@ python3 sensor_modality_comparison.py \
   --panel-h 300 \
   --save-video \
   --output sensor_modality_comparison.mp4
-
-## Sensor Modality Comparsion
+```
+## Dataset Statistics
 ```bash
 python3 dataset_statistics.py   --root /dataset  --outdir dataset_statistics \
   --split training \
