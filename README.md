@@ -332,12 +332,18 @@ If additional ROS 2 dependencies are missing, install them through `rosdep` or t
 If you use HIMAR in your research, please cite the associated paper. The BibTeX entry will be updated after publication.
 
 ```bibtex
-@article{himar,
-  title   = {HIMAR: Human-Informed Map Augmentation with Panoramic LiDAR Imaging for Enhanced Robotic Search-and-Rescue},
-  author  = {Imad, Muhammad and Shin, Soo Young},
-  journal = {To be updated},
-  year    = {To be updated}
-}
+@ARTICLE{11732147,
+  author={Imad, Muhammad and Shin, Soo Young},
+  journal={IEEE Transactions on Instrumentation and Measurement}, 
+  title={HIMAR: Human-Informed Map Augmentation With Panoramic LiDAR Imaging for Enhanced Robotic Search-and-Rescue}, 
+  year={2026},
+  volume={75},
+  number={},
+  pages={9705322-9705322},
+  keywords={Laser radar;Estimation;Signal detection;Measurement;Distance measurement;Location awareness;Training;Filtering;Filters;Image sensors;3-D human landmark estimation;human-informed map augmentation;LiDAR-based measurement;panoramic LiDAR imagery;search-and-rescue (SAR) robotics},
+  doi={10.1109/TIM.2026.3742101}}
+
+
 ```
 
 ---
